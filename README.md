@@ -1,6 +1,6 @@
 # uiskills
 
-A curated collection of **87 Claude Code skills** for UI/design engineering, plus the MCP servers and plugin setup that pair with them.
+A curated collection of **88 Claude Code skills** for UI/design engineering, plus the MCP servers and plugin setup that pair with them.
 
 Every skill is installed under `.claude/skills/` and works automatically in Claude Code (and other agents via the [`skills`](https://github.com/vercel-labs/skills) CLI). `skills-lock.json` pins every source repo and version. `.mcp.json` wires up the shadcn, Chrome DevTools, and Magic MCP servers, and `.claude/settings.json` preloads Anthropic's frontend-design plugin.
 
@@ -85,7 +85,7 @@ Run `21st help` for the full surface (bookmarks, teams, `generate`/`iterate` AI 
 - A few site entries are facets of one skill (e.g. the 18 `pbakaus` entries all live inside `impeccable`; AccessLint's 5 map to `audit`/`diff`/`scan`), so the real installable count from the site (85) is lower than its listing count.
 - `animejs` (from `BowTiedSwan/animejs-skills`) and `bklit-ui` (from `bklit/bklit-ui`) were added on top of the original import.
 
-## Skills (87)
+## Skills (88)
 
 - **12-principles-of-animation** — Audit animation code against Disney's 12 principles adapted for web. Use when reviewing motion, implementing animations,
 - **agent-browser** — Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, fil
@@ -103,7 +103,7 @@ Run `21st help` for the full surface (bookmarks, teams, `generate`/`iterate` AI 
 - **diff** — "Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based
 - **emil-design-eng** — This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible det
 - **fixing-accessibility** — Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, an
-- **fixing-metadata** — >
+- **fixing-metadata** — Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, fa
 - **fixing-motion-performance** — Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and 
 - **frontend-design** — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthe
 - **frontend-slides** — Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wan
@@ -142,6 +142,7 @@ Run `21st help` for the full surface (bookmarks, teams, `generate`/`iterate` AI 
 - **svelte-code-writer** — CLI tools for Svelte 5 documentation lookup and code analysis. MUST be used whenever creating, editing or analyzing any 
 - **swiftui-ui-patterns** — Best practices and example-driven guidance for building SwiftUI views and components, including navigation hierarchies, 
 - **swiss-design** — Apply a Swiss International Style design system using Tailwind CSS. Use when asked to style a webpage, clean up a UI, ap
+- **thermo-nuclear-code-quality-review** — Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use
 - **threejs-animation** — Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects
 - **threejs-fundamentals** — Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating
 - **threejs-geometry** — Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, 
@@ -155,7 +156,7 @@ Run `21st help` for the full surface (bookmarks, teams, `generate`/`iterate` AI 
 - **to-spring-or-not-to-spring** — Audit animation code for correct timing function selection. Use when reviewing motion implementations, debugging animati
 - **transitions-dev** — Production-ready CSS transitions for web apps. Use when implementing notification badges, dropdowns, modals, panel revea
 - **tsdown** — Bundle TypeScript and JavaScript libraries with blazing-fast speed powered by Rolldown. Use when building libraries, gen
-- **turborepo** — |
+- **turborepo** — Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines, dependsOn, caching, remote cache, the
 - **ui-ux-pro-max** — "UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product ty
 - **unocss** — UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, shortcut
 - **vercel-react-best-practices** — React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, r
